@@ -4,7 +4,7 @@
 
 ## Background
 
-**10+ years building software products.** PHP/Laravel 9–11, mobile apps, and 4 SaaS products shipped in professional roles — from PM to CEO at Learning Bootstrat and Skillogs. Then a formal data science training (ML to agentic systems), and since then a focus on AI agent harnessing, skill building, and deployment architecture with [Hermes Agent](https://github.com/NousResearch/hermes-agent).
+**6+ years building software products.** PHP/Laravel 9–11, mobile apps, and 4 SaaS products shipped in professional roles — from PM to CEO at Learning Boost and Skillogs. Then a formal data science training (ML to agentic systems), and since then a focus on AI agent harnessing, skill building, and deployment architecture with [Hermes Agent](https://github.com/NousResearch/hermes-agent).
 
 ## Featured work
 
