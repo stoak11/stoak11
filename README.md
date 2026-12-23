@@ -22,4 +22,4 @@ Python · PHP/Laravel · OpenAI/Anthropic APIs · Agent frameworks (Hermes, Lang
 - [LinkedIn](https://www.linkedin.com/in/stanbana)
 
 ---
-*Paris, France — open to AI platform and solution architecture roles.*
+*Paris, France — available for private consulting in AI platform integration and solution architecture.*
